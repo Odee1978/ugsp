@@ -1,0 +1,126 @@
+name: Bug report
+description: Report a problem with Ubuntu GNOME Starter Pack.
+title: "[Bug]: "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping us improve UGSP!
+
+        You can submit your report in English or Slovak.
+
+        Please do not include passwords, personal information,
+        access tokens or other sensitive data.
+
+  - type: input
+    id: ugsp-version
+    attributes:
+      label: UGSP version
+      description: Which version of UGSP are you using?
+      placeholder: "e.g. 0.6.0"
+    validations:
+      required: true
+
+  - type: input
+    id: ubuntu-version
+    attributes:
+      label: Ubuntu version
+      placeholder: "e.g. Ubuntu 26.04.1 LTS"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: session
+    attributes:
+      label: Desktop session
+      options:
+        - GNOME - Wayland
+        - GNOME - X11
+        - Other
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Affected feature
+      options:
+        - Installation
+        - Application startup
+        - System information
+        - Cooling and temperature monitoring
+        - Disks and storage devices
+        - Login screen
+        - Desktop icons and launchers
+        - Launcher security
+        - Flatpak integration
+        - Useful tools
+        - Settings
+        - Updates
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware information
+      description: Provide relevant hardware details if known.
+      placeholder: |
+        CPU:
+        GPU:
+        RAM:
+        Motherboard or laptop model:
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the problem
+      description: What happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open UGSP
+        2. Navigate to...
+        3. Click on...
+        4. The problem occurs...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Screenshots and diagnostic information
+      description: |
+        Attach relevant screenshots, logs or UGSP diagnostic
+        information. Remove any sensitive data before submitting.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked existing issues for similar reports.
+          required: true
+        - label: My report does not contain sensitive information.
+          required: true
