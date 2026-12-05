@@ -1,0 +1,32 @@
+Package: ubuntu-gnome-starter-pack
+Version: 0.5.29
+Architecture: amd64
+Installed-Size: 14917
+Maintainer: Ubuntu GNOME Starter Pack contributors
+Depends: curl, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: utils
+Filename: pool/main/u/ubuntu-gnome-starter-pack/ubuntu-gnome-starter-pack_0.5.29_amd64.deb
+Size: 4466756
+SHA256: 550644b5790ce5bfa1e96e1b4911abcbd7c65e7a5b63f60b591421e2c7d8b126
+SHA1: b5f2a24c367c89efe3adb60f43622424476fb350
+MD5sum: 0e5a85bc952788195164a2ac071b29fc
+Description: Ubuntu GNOME Starter Pack
+ (none)
+
+Package: ugsp
+Version: 0.5.29
+Architecture: all
+Maintainer: Ubuntu GNOME Starter Pack contributors
+Depends: ubuntu-gnome-starter-pack (>= 0.5.29)
+Homepage: https://linux.room.sk/ubuntu/
+Priority: optional
+Section: utils
+Filename: pool/main/u/ugsp/ugsp_0.5.29_all.deb
+Size: 578
+SHA256: a6ec9046b86f662cd13fc5c248fa9b49d4d40bc10aa414be70706af5ab05f5c2
+SHA1: e7b5d7fa6e1540261a80fec67e4ad1a205fca9c3
+MD5sum: 0edb6c4c47eca4308bff83f708e0059c
+Description: Ubuntu GNOME Starter Pack
+ Convenience package for installing Ubuntu GNOME Starter Pack.
+

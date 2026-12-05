@@ -1,0 +1,6 @@
+Archive: stable
+Component: main
+Origin: UGSP
+Label: Ubuntu GNOME Starter Pack
+Architecture: amd64
+Description: Official UGSP APT Repository
