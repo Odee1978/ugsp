@@ -5,35 +5,35 @@ Origin: UGSP
 Label: Ubuntu GNOME Starter Pack
 Suite: stable
 Codename: stable
-Date: Sat, 05 Dec 2026 20:19:54 UTC
+Date: Mon, 07 Dec 2026 01:29:50 UTC
 Architectures: amd64
 Components: main
 Description: Official UGSP APT Repository
 MD5Sum:
- d84ff52611e61697cda0deaf9c66e1c7 1294 main/binary-amd64/Packages
- f77d56ebf06040c48eb8efb8427668a3 675 main/binary-amd64/Packages.gz
+ 52d17a60f0637fb606f83b299bc02142 1299 main/binary-amd64/Packages
+ 9654907223811df0794b6cc66feed388 683 main/binary-amd64/Packages.gz
  8750ecd8c69a7442e281d00cd7821f17 140 main/binary-amd64/Release
 SHA1:
- 658d946926a88701dc9f2346d5d4f2b035331c10 1294 main/binary-amd64/Packages
- db43fa4b52e59a24a008611d339dc3d79fc16b31 675 main/binary-amd64/Packages.gz
+ 45abfafa07460f87491487f2ccf7b3690837658f 1299 main/binary-amd64/Packages
+ 3310b602d634c05a07c830c74d7739c5df750a5f 683 main/binary-amd64/Packages.gz
  50071971909e34b2ef2ecd56703625700516e43b 140 main/binary-amd64/Release
 SHA256:
- 04070c92695c61cdfa4682a775fefe3866b823be9fbe64956fb65b8970bee03e 1294 main/binary-amd64/Packages
- f003221fbfaae4e1d15fc2fc9318ae169feb33610096c198a0933760a26d3f45 675 main/binary-amd64/Packages.gz
+ c6fc78444815dbfeb9d7f0b030c0e75188a123d0c7e34dbaf6fdc9e600cffb6f 1299 main/binary-amd64/Packages
+ b5c2e08e113d0d0217aa129593d2486f8668236db5ef3ff965ec39b753ee6196 683 main/binary-amd64/Packages.gz
  907f63ea6f7ea11e8a47d0470ef0a443b2a6ad57dc78b5b93700cc3d958b2600 140 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEECwvfOWQMA3S5nxmrYNdGCBv91RAFAmsUcfAACgkQYNdGCBv9
-1RA2DA/+JmyhiHCyB6V1sk5ZvQB94eC2exXUZH5EosNZkkmS2y61mJlHE99YFx0U
-OvJZy7WraFeazrUg1vyps/RX7NQCa1kb9/jbNmwEHqTOEoRZrw/YGwLk6bSBd07N
-deJqEW/Mco6j5MhwnXgG6WRHkWUg4ng+4UQJp1jkOzXQpu+bcmha2TGL6sLv4Ez7
-Wa8LDK1heVR/TEzqFUX6FQy/AKWDq0ML/24dCtQsonE0VWgT5skYSlkYzHLImkIA
-yO8aCQSJitEbII6lyx6BvkoxjLulrFg7zIgVUcIz3AhuD1prCe1tJCHSQTY4q5Q7
-eilavKt8F8s+tOEXl5hIYYQSvDs+lGqkJ67ER0hav3AJOoRX6QgfiAAy1Hw8BEuM
-yhUT5bIb5PAW/vfRGIqX239Y4gPpaoh4d88nCR43EKc7yvH/e/hNZYF6Sjj38yr8
-CWzQaTJsCVnhXD/41zquzeuS+2ELttCacE9DnCy0op3lFUxePQILhHRtPJ0d/uWx
-e1efE7YSlyGy8tcS4MTO+1Yzfi892K98y6MoXoW9VqvjS8C9py3fvDrQHlXloPk5
-SPmC35RxRTNSynFYmrtcIQsNvsR31g5tzq0RUgSGiLmQmv7zfh+Sx1lzlRKMlJNn
-kInDtCrwrIx7z8hoVPqqoPlodL6YvDGSU6aSOBaiTXZhcU5KOt8=
-=GSYG
+iQIzBAEBCgAdFiEECwvfOWQMA3S5nxmrYNdGCBv91RAFAmsWDCAACgkQYNdGCBv9
+1RCN5xAAjfzimOVPWuMk5fYlLu55RtU9QpLlIbbplFKBhyW/yyM0UVl0oKnEdqA/
+p3RzBAOqVlAHYwMh+HistO+nXf2BBw+2zfvPc7nlHIysay4JNCaMTldWAbPyVzGk
+UWelc4gXVKIwMsSzPK0hPBNqGlLnyQfi39A3i813sEM7OA4GThAF+jPU2TFcIrWm
+qKskfLxSXU1jsJQljk+qD0VcN013zstiPv/SSsQW+md5p0e6VeKiTBFFCDRptUF6
+3cYUSshrcEnfHI+LBoYlDycJHSGJ0zSDHWmc3RRJc3naxkjSQxC8b0b3VnUyGfkd
+WYGUf7G+sANW6i7JIo1qt1yEgrwtsXxCHfeCEUaZ7l2VXc7n/OnWgmz8NsdagUtU
+u2F96kMDD7VqO9Be7Mp0mcGnEjekkAsAb+XtJXL2YWaQ4+7KX4CSZCZByzdeEtGP
+DsRLX1r4g7Xtq62/bXXWyG8+OP0wuvQ8YIZI6B6uQ0kpcaDzWNfa5p2t6m74eL4T
+4+Bax1JfCPLdlVbauAzlqXTB9kLEf+cE1xAvTUMzsVWnDRCOE3OML0nN/eXfOKjf
+y+FETLXmT4anL/lJh6t9FqMOLOsVYsep5piZgosNHTY5WNbxssUkRclj3S28qCZN
+7Ch0bVmo/6JT0U9MgtZDZBgdJ+XW2m4+2Hj31AyM9lkMgJl7sVc=
+=KqM4
 -----END PGP SIGNATURE-----
