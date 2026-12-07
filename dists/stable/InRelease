@@ -5,35 +5,35 @@ Origin: UGSP
 Label: Ubuntu GNOME Starter Pack
 Suite: stable
 Codename: stable
-Date: Mon, 07 Dec 2026 01:29:50 UTC
+Date: Mon, 07 Dec 2026 16:51:45 UTC
 Architectures: amd64
 Components: main
 Description: Official UGSP APT Repository
 MD5Sum:
- 52d17a60f0637fb606f83b299bc02142 1299 main/binary-amd64/Packages
- 9654907223811df0794b6cc66feed388 683 main/binary-amd64/Packages.gz
+ e2cb4cea5d6c38cb5547b94a7a1713bb 1301 main/binary-amd64/Packages
+ 87964d3cf33effa0640e054641230460 672 main/binary-amd64/Packages.gz
  8750ecd8c69a7442e281d00cd7821f17 140 main/binary-amd64/Release
 SHA1:
- 45abfafa07460f87491487f2ccf7b3690837658f 1299 main/binary-amd64/Packages
- 3310b602d634c05a07c830c74d7739c5df750a5f 683 main/binary-amd64/Packages.gz
+ 637bfdc298dec8c06536b02f0981380e3ee57076 1301 main/binary-amd64/Packages
+ 850c539ae1b025edd5eb8f503e6ad649878519e5 672 main/binary-amd64/Packages.gz
  50071971909e34b2ef2ecd56703625700516e43b 140 main/binary-amd64/Release
 SHA256:
- c6fc78444815dbfeb9d7f0b030c0e75188a123d0c7e34dbaf6fdc9e600cffb6f 1299 main/binary-amd64/Packages
- b5c2e08e113d0d0217aa129593d2486f8668236db5ef3ff965ec39b753ee6196 683 main/binary-amd64/Packages.gz
+ 5a952060101b6cc8982e586d1d7718ab0768da1611d45b9111f094f5e016d032 1301 main/binary-amd64/Packages
+ 9e8dd7b8c02459c44e058c6cd5c0b18b5820eec8bc08a264ed32d857c9e5c721 672 main/binary-amd64/Packages.gz
  907f63ea6f7ea11e8a47d0470ef0a443b2a6ad57dc78b5b93700cc3d958b2600 140 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEECwvfOWQMA3S5nxmrYNdGCBv91RAFAmsWDCAACgkQYNdGCBv9
-1RCN5xAAjfzimOVPWuMk5fYlLu55RtU9QpLlIbbplFKBhyW/yyM0UVl0oKnEdqA/
-p3RzBAOqVlAHYwMh+HistO+nXf2BBw+2zfvPc7nlHIysay4JNCaMTldWAbPyVzGk
-UWelc4gXVKIwMsSzPK0hPBNqGlLnyQfi39A3i813sEM7OA4GThAF+jPU2TFcIrWm
-qKskfLxSXU1jsJQljk+qD0VcN013zstiPv/SSsQW+md5p0e6VeKiTBFFCDRptUF6
-3cYUSshrcEnfHI+LBoYlDycJHSGJ0zSDHWmc3RRJc3naxkjSQxC8b0b3VnUyGfkd
-WYGUf7G+sANW6i7JIo1qt1yEgrwtsXxCHfeCEUaZ7l2VXc7n/OnWgmz8NsdagUtU
-u2F96kMDD7VqO9Be7Mp0mcGnEjekkAsAb+XtJXL2YWaQ4+7KX4CSZCZByzdeEtGP
-DsRLX1r4g7Xtq62/bXXWyG8+OP0wuvQ8YIZI6B6uQ0kpcaDzWNfa5p2t6m74eL4T
-4+Bax1JfCPLdlVbauAzlqXTB9kLEf+cE1xAvTUMzsVWnDRCOE3OML0nN/eXfOKjf
-y+FETLXmT4anL/lJh6t9FqMOLOsVYsep5piZgosNHTY5WNbxssUkRclj3S28qCZN
-7Ch0bVmo/6JT0U9MgtZDZBgdJ+XW2m4+2Hj31AyM9lkMgJl7sVc=
-=KqM4
+iQIzBAEBCgAdFiEECwvfOWQMA3S5nxmrYNdGCBv91RAFAmsW5CEACgkQYNdGCBv9
+1RDHHQ/9EhATeDRX6NsEamGO9qybme/ZCQezer/xq5s81miKYXF58olkX9wzA+lA
+NCl/UQpKucS0NoHmjTDbYNbPpf2eVlOjP8F1zYDoetb6IFQJ6U5Nb1G2RZKsejva
+9WUsWS6kqu3FhWSPn761Hrzk+hTX723dtNY4i6bjceJd+TXd4YiCglYO9IJKt3Fl
+Gu+xyqYa/l6VnNdfwRaipHIrMKRUy1Cghc06kU8Oa97JJWFAOipA+DuiMoeGkq1B
+w8dD0wwzAw0rr2CQidf1/dIy8ygjPBTXKPVdj++RpIlKCEkIdIQ0KuApQv0BwPWC
+Ecj4IPRHXRvIUe6ZGE6n0WiHXN9HnLl9XJGLXjwul5zbpjQH6jlV7zQKHXDvs8Lu
+nEqd1fbaIlDseRYEZFNb/6IenWp8Xor3wh7ImK48j6RjD9gvgnbyltZuzrY1nJrc
+J4ZzC+XbrH0oAjH/qCcweNmjpWy1i6gUrLlapTxrOY48JCUjMWWmaPMungjZEket
+e5XEUA8J2TqjPiVnAIja73xhrdaQFPfR2nd4UPvagbmfdVqAgtioGdSElzrB3LPW
+pDce/ApOgxz1fLTVug89NCQV6qNL3XfOLvcLhHwbLFMaMAfuDq/6so4iCd+hsrol
+sOpsO7WSl0ReXvOdcgeHpRO7RTaAsDoMbPr2SWkfxS7JXebOFYk=
+=5fgi
 -----END PGP SIGNATURE-----

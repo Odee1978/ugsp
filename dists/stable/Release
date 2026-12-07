@@ -2,19 +2,19 @@ Origin: UGSP
 Label: Ubuntu GNOME Starter Pack
 Suite: stable
 Codename: stable
-Date: Mon, 07 Dec 2026 01:29:50 UTC
+Date: Mon, 07 Dec 2026 16:51:45 UTC
 Architectures: amd64
 Components: main
 Description: Official UGSP APT Repository
 MD5Sum:
- 52d17a60f0637fb606f83b299bc02142 1299 main/binary-amd64/Packages
- 9654907223811df0794b6cc66feed388 683 main/binary-amd64/Packages.gz
+ e2cb4cea5d6c38cb5547b94a7a1713bb 1301 main/binary-amd64/Packages
+ 87964d3cf33effa0640e054641230460 672 main/binary-amd64/Packages.gz
  8750ecd8c69a7442e281d00cd7821f17 140 main/binary-amd64/Release
 SHA1:
- 45abfafa07460f87491487f2ccf7b3690837658f 1299 main/binary-amd64/Packages
- 3310b602d634c05a07c830c74d7739c5df750a5f 683 main/binary-amd64/Packages.gz
+ 637bfdc298dec8c06536b02f0981380e3ee57076 1301 main/binary-amd64/Packages
+ 850c539ae1b025edd5eb8f503e6ad649878519e5 672 main/binary-amd64/Packages.gz
  50071971909e34b2ef2ecd56703625700516e43b 140 main/binary-amd64/Release
 SHA256:
- c6fc78444815dbfeb9d7f0b030c0e75188a123d0c7e34dbaf6fdc9e600cffb6f 1299 main/binary-amd64/Packages
- b5c2e08e113d0d0217aa129593d2486f8668236db5ef3ff965ec39b753ee6196 683 main/binary-amd64/Packages.gz
+ 5a952060101b6cc8982e586d1d7718ab0768da1611d45b9111f094f5e016d032 1301 main/binary-amd64/Packages
+ 9e8dd7b8c02459c44e058c6cd5c0b18b5820eec8bc08a264ed32d857c9e5c721 672 main/binary-amd64/Packages.gz
  907f63ea6f7ea11e8a47d0470ef0a443b2a6ad57dc78b5b93700cc3d958b2600 140 main/binary-amd64/Release
