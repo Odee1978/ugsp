@@ -1,34 +1,33 @@
 Package: ubuntu-gnome-starter-pack
-Version: 0.6.2
+Version: 0.6.3
 Architecture: amd64
-Installed-Size: 20776
+Installed-Size: 21896
 Maintainer: Ubuntu GNOME Starter Pack contributors
 Homepage: https://linux.room.sk/ubuntu/ugsp/
 Depends: curl, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: fonts-noto-color-emoji
 Priority: optional
 Section: utils
-Filename: pool/main/u/ubuntu-gnome-starter-pack/ubuntu-gnome-starter-pack_0.6.2_amd64.deb
-Size: 3754236
-SHA256: 074dcafdc5a195d7c9d99fbd0c6cb7773070bed2df586976fb9aa992db5c7446
-SHA1: 52579de6a316aa8823a7232032d83120d624cb28
-MD5sum: e2722531d543a44e1e5fd575255be62c
+Filename: pool/main/u/ubuntu-gnome-starter-pack/ubuntu-gnome-starter-pack_0.6.3_amd64.deb
+Size: 3995174
+SHA256: 2dbb38a95f93ba0c64742aa3659a9450e6ed28ccde37291604ff502c4f50908c
+SHA1: 5a4769b47fdbdcb5484b0d580cc746815587bd2b
+MD5sum: c7659bad48d5603ea4c276fb10036399
 Description: Ubuntu GNOME desktop configuration and system management tool
  Configure your GNOME desktop, inspect system information, manage desktop icons and explore useful system tools.
 
 Package: ugsp
-Version: 0.6.2
+Version: 0.6.3
 Architecture: all
+Depends: ubuntu-gnome-starter-pack (>= 0.6.3)
 Maintainer: Ubuntu GNOME Starter Pack contributors
-Depends: ubuntu-gnome-starter-pack (>= 0.6.2)
 Homepage: https://linux.room.sk/ubuntu/ugsp/
 Priority: optional
 Section: utils
-Filename: pool/main/u/ugsp/ugsp_0.6.2_all.deb
-Size: 584
-SHA256: 5856f5f8cbb3afb7ab1f6ae11e23e286e31292c2eeb42a0b166c4f2303388f9a
-SHA1: b6b5bdf39a7f218eae503c53bd01cc187f08b78b
-MD5sum: ce90c104ed9a79c2aa8f1b6a01923ae1
-Description: Ubuntu GNOME Starter Pack
- Convenience package for installing Ubuntu GNOME Starter Pack.
+Filename: pool/main/u/ugsp/ugsp_0.6.3_all.deb
+Size: 554
+SHA256: ae731f7f6a0100753a3b4f394c2ea21ca0eb7f0501a21956fac02783a8988e85
+SHA1: a7d47edf3eebd72ea8759ade31d2723810432908
+MD5sum: 8ed2723d4acdc41732b20b5281936ebb
+Description: Ubuntu GNOME Starter Pack metapackage
 
